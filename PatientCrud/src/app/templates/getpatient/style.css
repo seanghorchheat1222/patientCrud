@@ -1,0 +1,67 @@
+:root{
+  color: #008F8C;
+  color: rgb(255, 255, 255)
+}
+
+.title h1{
+ color:#008F8C;
+ font-weight: bolder;
+}
+
+.btnAdd button{
+  width: 200px;
+  font-size: 14px;
+  height: 40px;
+  font-weight: bolder;
+  border: none;
+  background-color: #008F8C;
+  color: rgb(255, 255, 255);
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+table{
+  background-color: #008F8C;
+  color: rgb(255, 255, 255);
+  width: 100%;
+}
+
+table thead{
+  border-bottom: 2px solid rgb(255, 255, 255);
+}
+
+table thead tr th{
+  text-align: center;
+}
+
+table tbody tr{
+  margin-top: 0.3rem;
+}
+
+table tbody tr td{
+  text-align: center;
+}
+
+.groupbuttontable{
+  display: flex;
+  justify-content: center;
+  gap: 0.3rem
+}
+
+.btnEdit button{
+ background-color: #B57114;
+ border: none;
+ color: rgb(255, 255, 255);
+ width: 70px;
+ font-size: 14px;
+ font-weight: bolder;
+}
+
+.btnDelete button{
+ background-color: #962B09;
+ border: none;
+ color: rgb(255, 255, 255);
+ width: 70px;
+ font-size: 14px;
+ font-weight: bolder;
+}

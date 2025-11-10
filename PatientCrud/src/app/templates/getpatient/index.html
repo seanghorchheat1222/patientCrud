@@ -1,0 +1,41 @@
+<div class="container">
+   <div class="title">
+    <h1>Patient List</h1>
+   </div>
+   <div class="btnAdd">
+    <button routerLink="/addpatient">ADD NEW PATIENT</button>
+   </div>
+
+   <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>NAME</th>
+        <th>AGE</th>
+        <th>GENDER</th>
+        <th>PHONE</th>
+        <th>ACTION</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let patient of patients">
+      <td>{{patient.id}}</td>
+      <td>{{patient.name}}</td>
+      <td>{{patient.age}}</td>
+      <td>{{patient.gender}}</td>
+      <td>{{patient.phone}}</td>
+      <td>
+        <div class="groupbuttontable">
+         <div  class="btnEdit">
+          <button [routerLink]="['/editpatient', patient.id]">EDIT</button>
+        </div>
+        <div class="btnDelete" (click)="deletePatient(patient.id!)">
+          <button >DELETE</button >
+        </div>
+        </div>
+      </td>
+      </tr>
+      
+    </tbody>
+   </table>
+</div>

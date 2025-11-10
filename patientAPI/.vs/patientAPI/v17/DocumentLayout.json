@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\models\\patientcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\models\\patientcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\authentication\\apikeyauthmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\authentication\\apikeyauthmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\authentication\\authconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\authentication\\authconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\patientapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\patientapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\migrations\\patientcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\migrations\\patientcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\migrations\\20251104061911_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\migrations\\20251104061911_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\patientapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\patientapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|e:\\project-two\\enterprise-project\\patientcrud\\patientapi\\patientapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1DE29E-E227-4478-829A-E8AA6620B34E}|patientAPI\\patientAPI.csproj|solutionrelative:patientapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "patientAPI\\Controllers\\PatientController.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "patientAPI\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:20:40.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiKeyAuthMiddleware.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Authentication\\ApiKeyAuthMiddleware.cs",
+              "RelativeDocumentMoniker": "patientAPI\\Authentication\\ApiKeyAuthMiddleware.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Authentication\\ApiKeyAuthMiddleware.cs",
+              "RelativeToolTip": "patientAPI\\Authentication\\ApiKeyAuthMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:18:33.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "patientAPI\\appsettings.Development.json",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\appsettings.Development.json",
+              "RelativeToolTip": "patientAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T06:16:32.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Program.cs",
+              "RelativeDocumentMoniker": "patientAPI\\Program.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Program.cs",
+              "RelativeToolTip": "patientAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:14:05.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "patientAPI.http",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\patientAPI.http",
+              "RelativeDocumentMoniker": "patientAPI\\patientAPI.http",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\patientAPI.http",
+              "RelativeToolTip": "patientAPI\\patientAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-06T06:14:22.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "patientAPI\\appsettings.json",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\appsettings.json",
+              "RelativeToolTip": "patientAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T06:14:23.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "patientAPI\\Models\\Patient.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Models\\Patient.cs",
+              "RelativeToolTip": "patientAPI\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T05:45:17.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "patientAPI\\WeatherForecast.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "patientAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T05:44:41.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientContext.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Models\\PatientContext.cs",
+              "RelativeDocumentMoniker": "patientAPI\\Models\\PatientContext.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Models\\PatientContext.cs",
+              "RelativeToolTip": "patientAPI\\Models\\PatientContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:07:40.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthConstants.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Authentication\\AuthConstants.cs",
+              "RelativeDocumentMoniker": "patientAPI\\Authentication\\AuthConstants.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Authentication\\AuthConstants.cs",
+              "RelativeToolTip": "patientAPI\\Authentication\\AuthConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:15:33.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PatientContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Migrations\\PatientContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "patientAPI\\Migrations\\PatientContextModelSnapshot.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Migrations\\PatientContextModelSnapshot.cs",
+              "RelativeToolTip": "patientAPI\\Migrations\\PatientContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T03:17:18.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251104061911_InitialCreate.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Migrations\\20251104061911_InitialCreate.cs",
+              "RelativeDocumentMoniker": "patientAPI\\Migrations\\20251104061911_InitialCreate.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Migrations\\20251104061911_InitialCreate.cs",
+              "RelativeToolTip": "patientAPI\\Migrations\\20251104061911_InitialCreate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:19:11.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "patientAPI.csproj",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\patientAPI.csproj",
+              "RelativeDocumentMoniker": "patientAPI\\patientAPI.csproj",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\patientAPI.csproj",
+              "RelativeToolTip": "patientAPI\\patientAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T02:12:58.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "patientAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\patientcrud\\patientAPI\\patientAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "patientAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:16:41.006Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

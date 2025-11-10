@@ -1,0 +1,42 @@
+<div class="container">
+  <div class="btnBack">
+    <button routerLink="/">BACK</button>
+  </div>
+  <div class="title">
+    <h1>Add Patient</h1>
+  </div>
+  
+  <div class="formbg">
+  <form>
+    <div class="row">
+    <div class="inputgroup col-12">
+      <label>NAME</label>
+      <input [(ngModel)]="newPatient.name" name="name" class="col-12" required>
+    </div>
+
+    <div class="inputgroup col-lg-6 col-md-6 col-12">
+      <label>AGE</label>
+      <input [(ngModel)]="newPatient.age" name="age" class="col-12">
+    </div>
+
+    <div class="inputgroup col-lg-6 col-md-6 col-12">
+      <label>GENDER</label>
+      <select [(ngModel)]="newPatient.gender"  class="col-12" name="gender">
+        <option value="Male">MALE</option>
+        <option value="Female">FEMALE</option>
+      </select>
+    </div>
+
+   <div class="inputgroup col-12">
+      <label>PHONE</label>
+      <input [(ngModel)]="newPatient.phone" class="col-12" name="phone" >
+    </div>
+    </div>
+  </form>
+      <div class="col-12 d-flex justify-content-end">
+    <div class="btnAdd" (click)="setPatient()">
+      <button>ADD PATIENT</button>
+    </div>
+    </div>
+</div>
+</div>

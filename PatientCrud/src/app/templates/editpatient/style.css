@@ -1,0 +1,79 @@
+:root{
+  color: #038C25;
+  color: rgb(255, 255, 255)
+}
+
+.btnBack button{
+  width: 150px;
+  font-size: 14px;
+  height: 40px;
+  font-weight: bolder;
+  border: none;
+  background-color: #008F8C;
+  color: rgb(255, 255, 255);
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.title h1{
+ color:#008F8C;
+ font-weight: bolder;
+ margin-bottom: 0.5rem;
+}
+
+.formbg{
+  background-color: #008F8C;
+  height: 17rem;
+  position: relative
+}
+
+@media screen and (max-width: 768.5px)  {
+  .formbg{
+  height: 20rem;
+}
+}
+
+form{
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+}
+
+.inputgroup label{
+ color: rgb(255, 255, 255);
+ font-weight: bolder;
+}
+
+.inputgroup input{
+  outline: none;
+  border: none;
+  height: 35px;
+  padding-left: 0.5rem;
+}
+
+.inputgroup select{
+  border: none;
+  height: 35px;
+  padding-left: 0.5rem;
+  font-weight: bolder;
+  color: #008F8C;
+}
+
+.btnAdd button{
+  margin-top: 1rem;
+  background-color: #038C25;
+  border: none;
+  border-top: 20px solid rgb(255, 255, 255);
+  border-left: 20px solid rgb(255, 255, 255);
+  width: 200px;
+  font-size: 14px;
+  height: 60px;
+  color: rgb(255, 255, 255);
+  font-weight: bolder;
+  position: absolute;
+  bottom: 0;
+  right: 0
+}
+
+
+
